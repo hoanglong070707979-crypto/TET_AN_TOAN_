@@ -1,0 +1,826 @@
+﻿TẾT AN TOÀN — LỜI THOẠI ĐỂ SAO CHÉP VÀ TẠO MP3
+Mỗi câu nằm riêng giữa [BAT_DAU_SAO_CHEP] và [KET_THUC_SAO_CHEP]. Chỉ sao chép lời thoại ở giữa.
+Cả 112 câu đã có MP3. Mỗi file giữ riêng theo audio_path; bảng có tên voice đã chọn.
+
+============ BẠN GIẢ MẠO (2 câu) ============
+
+Mã: SCENE_02_L01 | Cảnh: SCENE_02 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: BẠN | Voice ID: VOICE_FRIEND_FAKE | Voice audio: Bao High
+File: audio/SCENE_02_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Minh ơi! Tớ vừa đổi điện thoại nên không đăng nhập được. Cậu gửi tớ mã xác minh vừa gửi đến máy cậu được không?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_L03 | Cảnh: SCENE_02 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: BẠN | Voice ID: VOICE_FRIEND_FAKE | Voice audio: Bao High
+File: audio/SCENE_02_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Nhanh lên! Tớ đang cần gấp, không có mã là mất tài khoản mất!
+[KET_THUC_SAO_CHEP]
+
+============ BẠN THẬT (1 câu) ============
+
+Mã: SCENE_02_A_L01 | Cảnh: SCENE_02 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: BẠN THẬT | Voice ID: VOICE_FRIEND_REAL | Voice audio: Bao High
+File: audio/SCENE_02_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Ơ? Tớ có nhắn gì cho cậu đâu! Tài khoản của tớ hình như bị người khác chiếm rồi!
+[KET_THUC_SAO_CHEP]
+
+============ BỐ (3 câu) ============
+
+Mã: SCENE_06_A_L02 | Cảnh: SCENE_06 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: BỐ | Voice ID: VOICE_DAD | Voice audio: Marcus Vietnamese High
+File: audio/SCENE_06_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Con làm đúng rồi. Cơ quan chức năng không yêu cầu trẻ em tự giải quyết những việc như vậy qua điện thoại.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_A_L03 | Cảnh: SCENE_10 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: BỐ | Voice ID: VOICE_DAD | Voice audio: Declan Vietnamese High
+File: audio/SCENE_10_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Việc đe dọa người khác là sai. Bố mẹ sẽ cùng con xử lý.
+[KET_THUC_SAO_CHEP]
+
+Mã: ENDING_01_L03 | Cảnh: ENDING_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: BỐ | Voice ID: VOICE_DAD | Voice audio: Declan Vietnamese High
+File: audio/ENDING_01_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Điều quan trọng không phải là con luôn đưa ra lựa chọn hoàn hảo, mà là biết dừng lại, kiểm tra và tìm sự giúp đỡ khi cần.
+[KET_THUC_SAO_CHEP]
+
+============ CÔNG AN GIẢ MẠO (3 câu) ============
+
+Mã: SCENE_06_L01 | Cảnh: SCENE_06 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_POLICE_FAKE | Voice audio: Declan Vietnamese High
+File: audio/SCENE_06_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chúng tôi là cơ quan công an. Bố mẹ cháu đang liên quan đến một vụ việc nghiêm trọng.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_L03 | Cảnh: SCENE_06 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_POLICE_FAKE | Voice audio: Thu Trang
+File: audio/SCENE_06_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Cháu cần cung cấp địa chỉ, thông tin gia đình và giữ bí mật. Không được kể với bất kỳ ai.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_L05 | Cảnh: SCENE_06 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_POLICE_FAKE | Voice audio: Thu Trang
+File: audio/SCENE_06_L05.mp3
+[BAT_DAU_SAO_CHEP]
+Nếu không hợp tác, gia đình cháu sẽ gặp rắc rối!
+[KET_THUC_SAO_CHEP]
+
+============ DẪN CHUYỆN (4 câu) ============
+
+Mã: CONTEXT_01_L01 | Cảnh: CONTEXT_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: DẪN CHUYỆN | Voice ID: VOICE_NARRATOR | Voice audio: Ngoc
+File: audio/CONTEXT_01_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Những ngày giáp Tết, không khí trong nhà Minh rộn ràng hơn bao giờ hết. Bố mẹ đang tất bật trang trí đào, quất để đón một năm mới thật ấm áp.
+[KET_THUC_SAO_CHEP]
+
+Mã: CONTEXT_02_L01 | Cảnh: CONTEXT_02 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: DẪN CHUYỆN | Voice ID: VOICE_NARRATOR | Voice audio: Minh
+File: audio/CONTEXT_02_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Đây là Minh. Suốt nhiều tháng qua, Minh đã dành dụm được 1 triệu đồng tiền tiết kiệm với mong muốn tự tay mua một món quà Tết thật ý nghĩa dành tặng bố mẹ.
+[KET_THUC_SAO_CHEP]
+
+Mã: CONTEXT_03_L01 | Cảnh: CONTEXT_03 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: DẪN CHUYỆN | Voice ID: VOICE_NARRATOR | Voice audio: Minh
+File: audio/CONTEXT_03_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Với số tiền 1 triệu cùng chiếc điện thoại trên tay, Minh hào hứng bước ra phố — mà không ngờ rằng phía trước đang có rất nhiều cạm bẫy lừa đảo trực tuyến chờ sẵn.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_CONV_L01 | Cảnh: SCENE_10 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: DẪN CHUYỆN | Voice ID: VOICE_NARRATOR | Voice audio: Minh
+File: audio/SCENE_10_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Minh quyết định kể toàn bộ sự việc với bố mẹ.
+[KET_THUC_SAO_CHEP]
+
+============ GIÁO VIÊN (1 câu) ============
+
+Mã: SCENE_07_A_L02 | Cảnh: SCENE_07 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: GIÁO VIÊN | Voice ID: VOICE_TEACHER | Voice audio: Minh
+File: audio/SCENE_07_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Cô chưa nhận được thông báo nào về chương trình này. Em đừng gửi thông tin cá nhân nhé.
+[KET_THUC_SAO_CHEP]
+
+============ HỆ THỐNG (23 câu) ============
+
+Mã: INTRO_01_A_L02 | Cảnh: INTRO_01 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Minh
+File: audio/INTRO_01_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Chính xác! Không nên truy cập liên kết nhận tiền không rõ nguồn gốc. Hãy kiểm tra thông tin qua ứng dụng hoặc kênh chính thức của ngân hàng.
+[KET_THUC_SAO_CHEP]
+
+Mã: INTRO_01_B_L02 | Cảnh: INTRO_01 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/INTRO_01_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Đây có thể là trang giả mạo nhằm chiếm quyền truy cập tài khoản. Hãy đóng trang, không nhập thông tin và nhờ người lớn kiểm tra.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_A_L03 | Cảnh: SCENE_01 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/SCENE_01_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Rất tốt! Không cung cấp mã xác minh cho người lạ. Hãy kiểm tra đơn hàng bằng kênh chính thức.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_B_L02 | Cảnh: SCENE_01 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/SCENE_01_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Việc làm theo hướng dẫn có thể khiến thông tin cá nhân hoặc tài khoản của em bị đánh cắp. Hãy dừng lại và báo người lớn.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_A_L03 | Cảnh: SCENE_02 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/SCENE_02_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Kẻ gian có thể giả danh người quen để lấy mã đăng nhập. Hãy xác minh bằng một kênh liên lạc khác.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_B_L02 | Cảnh: SCENE_02 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/SCENE_02_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Không chia sẻ mã xác minh cho bất kỳ ai, kể cả tài khoản mang tên người quen.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_A_L02 | Cảnh: SCENE_03 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Thu
+File: audio/SCENE_03_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Chính xác! Các chương trình tặng vật phẩm phải được kiểm tra qua kênh chính thức.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_B_L02 | Cảnh: SCENE_03 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Rowan Vietnamese High
+File: audio/SCENE_03_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Trang giả mạo có thể được dùng để đánh cắp tài khoản và vật phẩm trong game.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_A_L02 | Cảnh: SCENE_04 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_04_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Rất tốt! Cần kiểm tra nguồn gốc cửa hàng, đánh giá đáng tin cậy, chính sách mua hàng và phương thức thanh toán.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_B_L03 | Cảnh: SCENE_04 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_04_B_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Đây là dấu hiệu cảnh báo lừa đảo mua bán. Đừng chuyển tiền vội chỉ vì quảng cáo giá rẻ hoặc thúc giục.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_A_L03 | Cảnh: SCENE_05 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_05_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Kẻ gian có thể giả giọng người thân bằng công nghệ AI. Hãy xác minh qua một kênh liên lạc đáng tin cậy.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_B_L02 | Cảnh: SCENE_05 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_05_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Yêu cầu chuyển tiền, mua thẻ hoặc giữ bí mật bất thường cần được xác minh với người thân.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_A_L03 | Cảnh: SCENE_06 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_06_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Không cung cấp thông tin cá nhân, không làm theo yêu cầu đe dọa và hãy nhờ người lớn xác minh.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_B_L02 | Cảnh: SCENE_06 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_06_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Đe dọa, gây hoảng sợ và yêu cầu giữ bí mật là dấu hiệu đáng ngờ. Em không phải tự giải quyết việc này.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_A_L03 | Cảnh: SCENE_07 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_07_A_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Học bổng đáng tin cậy cần có đơn vị tổ chức và thông tin xác minh rõ ràng. Hãy hỏi nhà trường trước.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_B_L02 | Cảnh: SCENE_07 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_07_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Việc cung cấp dữ liệu học sinh cho đơn vị không rõ ràng có thể gây mất an toàn thông tin.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_A_L02 | Cảnh: SCENE_08 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_08_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Việc làm yêu cầu nộp tiền trước hoặc cung cấp mã xác minh là dấu hiệu cần cảnh giác.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_B_L03 | Cảnh: SCENE_08 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_08_B_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Đây có thể là hình thức lừa đảo nhiệm vụ. Hãy dừng giao dịch và báo người lớn.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_A_L02 | Cảnh: SCENE_09 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_09_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Kẻ gian thường tạo cảm giác khẩn cấp để khiến nạn nhân hành động thiếu suy nghĩ.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_B_L02 | Cảnh: SCENE_09 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_09_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Đây có thể là trang giả mạo nhằm thu thập thông tin đăng nhập. Hãy đóng trang và kiểm tra bằng ứng dụng chính thức.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_A_L04 | Cảnh: SCENE_10 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_10_A_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Em không có lỗi khi bị đe dọa. Không gửi thêm thông tin, không làm theo yêu cầu và hãy tìm sự giúp đỡ từ người lớn đáng tin cậy.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_B_L02 | Cảnh: SCENE_10 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/SCENE_10_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Đừng tự trách bản thân. Người đe dọa em mới là người có hành vi sai trái. Em có thể dừng liên lạc và tìm người lớn đáng tin cậy để được giúp đỡ.
+[KET_THUC_SAO_CHEP]
+
+Mã: ENDING_01_L05 | Cảnh: ENDING_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: HỆ THỐNG | Voice ID: VOICE_SYSTEM | Voice audio: Quang
+File: audio/ENDING_01_L05.mp3
+[BAT_DAU_SAO_CHEP]
+Bạn không cần phải biết tất cả mọi thứ để tự bảo vệ mình. Chỉ cần biết dừng lại, suy nghĩ và tìm đúng người giúp đỡ.
+[KET_THUC_SAO_CHEP]
+
+============ MẸ (3 câu) ============
+
+Mã: SCENE_05_A_L02 | Cảnh: SCENE_05 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MẸ | Voice ID: VOICE_MOM | Voice audio: Quang
+File: audio/SCENE_05_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Mẹ vẫn ở đây mà! Con làm đúng rồi, phải kiểm tra trước khi làm theo yêu cầu bất thường.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_A_L02 | Cảnh: SCENE_10 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MẸ | Voice ID: VOICE_MOM | Voice audio: Quang
+File: audio/SCENE_10_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Con cứ bình tĩnh. Con không phải tự giải quyết chuyện này một mình.
+[KET_THUC_SAO_CHEP]
+
+Mã: ENDING_01_L01 | Cảnh: ENDING_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MẸ | Voice ID: VOICE_MOM | Voice audio: Quang
+File: audio/ENDING_01_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Năm nay con có vẻ trưởng thành hơn nhiều rồi đấy!
+[KET_THUC_SAO_CHEP]
+
+============ MINH (50 câu) ============
+
+Mã: INTRO_01_L01 | Cảnh: INTRO_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/INTRO_01_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chúc mừng năm mới! Không biết hôm nay có ai lì xì mình không nhỉ?
+[KET_THUC_SAO_CHEP]
+
+Mã: INTRO_01_L03 | Cảnh: INTRO_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/INTRO_01_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Mới sáng mùng 1 Tết đã có thông báo gì thế này... Nhận lì xì may mắn 500k từ ngân hàng?
+[KET_THUC_SAO_CHEP]
+
+Mã: INTRO_01_A_L01 | Cảnh: INTRO_01 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/INTRO_01_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Khoan đã! Mình phải kiểm tra xem đây có phải thông báo chính thức không. Tự nhiên được tặng tiền mà lại phải nhấn vào một đường link lạ?
+[KET_THUC_SAO_CHEP]
+
+Mã: INTRO_01_B_L01 | Cảnh: INTRO_01 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/INTRO_01_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Ủa? Sao lại yêu cầu cả mật khẩu và mã xác minh nhỉ? Có gì đó không ổn...
+[KET_THUC_SAO_CHEP]
+
+Mã: INTRO_01_CONV_L01 | Cảnh: INTRO_01 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/INTRO_01_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Đúng là không nên vội vàng chỉ vì một món quà miễn phí!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_L02 | Cảnh: SCENE_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_01_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Nhưng em có đặt hàng gì đâu ạ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_A_L01 | Cảnh: SCENE_01 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_01_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em sẽ kiểm tra lại với bố mẹ. Em không cung cấp mã xác minh qua điện thoại đâu ạ.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_B_L01 | Cảnh: SCENE_01 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_01_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Sao trang này lại yêu cầu nhiều thông tin như vậy?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_CONV_L01 | Cảnh: SCENE_01 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_01_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Từ giờ phải kiểm tra đơn hàng trước đã!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_L02 | Cảnh: SCENE_02 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_02_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Ủa? Sao mã lại gửi về máy mình nhỉ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_A_L02 | Cảnh: SCENE_02 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_02_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+May mà mình gọi xác minh trước!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_B_L01 | Cảnh: SCENE_02 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_02_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Khoan đã... Mã này dùng để đăng nhập tài khoản mà!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_02_CONV_L01 | Cảnh: SCENE_02 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_02_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Thân thiết đến đâu cũng phải xác minh khi có yêu cầu bất thường!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_L02 | Cảnh: SCENE_03 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_03_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Thật á? Mình đang cần xu để mua trang phục này!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_A_L01 | Cảnh: SCENE_03 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_03_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Quà miễn phí mà phải đăng nhập vào trang lạ thì đáng nghi quá!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_B_L01 | Cảnh: SCENE_03 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_03_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Sao giao diện giống hệt game mà địa chỉ lại khác nhỉ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_CONV_L01 | Cảnh: SCENE_03 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_03_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Mình thích chơi game, nhưng không thể vì một món quà mà đánh đổi tài khoản!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_L02 | Cảnh: SCENE_04 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_04_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Wow! Món quà này bình thường tận 800.000 đồng, giờ chỉ còn 160.000 đồng!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_A_L01 | Cảnh: SCENE_04 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_04_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em muốn kiểm tra cửa hàng trước khi đặt ạ.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_B_L01 | Cảnh: SCENE_04 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_04_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em chuyển khoản rồi ạ. Bao giờ shop gửi hàng vậy chị?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_B_L02 | Cảnh: SCENE_04 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_04_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Ơ... Sao shop không trả lời nữa?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_04_CONV_L01 | Cảnh: SCENE_04 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_04_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Món quà cho bố mẹ phải được chọn cẩn thận mới được!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_L03 | Cảnh: SCENE_05 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_05_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Nhưng mẹ đang ở nhà mà?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_A_L01 | Cảnh: SCENE_05 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_05_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Mẹ ơi, nãy có người gọi nói là mẹ và bảo con mua thẻ nạp!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_B_L01 | Cảnh: SCENE_05 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_05_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Sao mẹ lại yêu cầu con giữ bí mật với bố nhỉ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_CONV_L01 | Cảnh: SCENE_05 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_05_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Dù giọng nói có quen thuộc đến đâu, mình vẫn phải xác minh!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_L02 | Cảnh: SCENE_06 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_06_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Dạ? Bố mẹ cháu ạ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_L04 | Cảnh: SCENE_06 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_06_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Nhưng cháu không biết chuyện gì đang xảy ra...
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_A_L01 | Cảnh: SCENE_06 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_06_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Cháu sẽ trao đổi với bố mẹ trước. Cháu không cung cấp thông tin gia đình qua cuộc gọi này.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_B_L01 | Cảnh: SCENE_06 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_06_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Cháu... cháu phải làm gì ạ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_06_CONV_L01 | Cảnh: SCENE_06 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_06_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Có chuyện gì cũng phải nói với bố mẹ hoặc người lớn đáng tin cậy!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_L02 | Cảnh: SCENE_07 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Quang
+File: audio/SCENE_07_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Học bổng 2 triệu đồng? Nếu nhận được thì mình có thể mua quà cho bố mẹ!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_A_L01 | Cảnh: SCENE_07 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Trang
+File: audio/SCENE_07_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em sẽ hỏi cô giáo chủ nhiệm trước ạ.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_B_L01 | Cảnh: SCENE_07 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Trang
+File: audio/SCENE_07_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Sao lại yêu cầu cả thông tin gia đình nữa?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_07_CONV_L01 | Cảnh: SCENE_07 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Trang
+File: audio/SCENE_07_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Mình sẽ không đánh đổi thông tin cá nhân chỉ để nhận một suất học bổng!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_L02 | Cảnh: SCENE_08 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_08_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Công việc này có vẻ phù hợp với mình!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_L04 | Cảnh: SCENE_08 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_08_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Có phải nạp tiền trước không ạ?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_A_L01 | Cảnh: SCENE_08 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_08_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em xin phép không tham gia. Em sẽ kiểm tra công việc với gia đình trước.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_B_L02 | Cảnh: SCENE_08 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_08_B_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Ủa? Sao cứ phải nộp thêm tiền vậy?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_CONV_L01 | Cảnh: SCENE_08 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_08_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Không có công việc nào đáng để mình mạo hiểm thông tin và tiền bạc như vậy!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_L02 | Cảnh: SCENE_09 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_09_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Ơ? Tài khoản của mình sắp bị khóa sao?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_A_L01 | Cảnh: SCENE_09 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_09_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Không có thông báo khóa tài khoản nào cả. Hóa ra tin nhắn kia rất đáng ngờ!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_B_L01 | Cảnh: SCENE_09 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_09_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Trang này giống thật quá... Nhưng địa chỉ lại lạ!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_CONV_L01 | Cảnh: SCENE_09 | Nhánh: converge | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_09_CONV_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Không để sự vội vàng khiến mình mắc bẫy!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_L02 | Cảnh: SCENE_10 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_10_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Bạn là ai? Sao lại biết những chuyện này?
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_L04 | Cảnh: SCENE_10 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_10_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Mình phải làm sao bây giờ...
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_A_L01 | Cảnh: SCENE_10 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_10_A_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Bố mẹ ơi, con đang gặp một chuyện không ổn trên mạng. Con cần bố mẹ giúp đỡ.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_B_L01 | Cảnh: SCENE_10 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/SCENE_10_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Mình sợ quá... Mình không biết phải nói với ai.
+[KET_THUC_SAO_CHEP]
+
+Mã: ENDING_01_L02 | Cảnh: ENDING_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/ENDING_01_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Con nhận ra rằng trên mạng có rất nhiều điều thú vị, nhưng cũng có những người lợi dụng sự tin tưởng và thiếu cảnh giác của chúng ta.
+[KET_THUC_SAO_CHEP]
+
+Mã: ENDING_01_L04 | Cảnh: ENDING_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: MINH | Voice ID: VOICE_MINH | Voice audio: Hoa
+File: audio/ENDING_01_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Con sẽ nhớ ba điều: Không vội tin, không tùy tiện chia sẻ thông tin và luôn hỏi người lớn khi gặp chuyện đáng ngờ!
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI BÁN (1 câu) ============
+
+Mã: SCENE_04_L03 | Cảnh: SCENE_04 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI BÁN | Voice ID: VOICE_SELLER | Voice audio: Hoa
+File: audio/SCENE_04_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Em chuyển khoản trước nhé. Chương trình chỉ còn vài phút. Bên chị không nhận thanh toán khi giao hàng.
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI ĐE DỌA (3 câu) ============
+
+Mã: SCENE_10_L01 | Cảnh: SCENE_10 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI LẠ | Voice ID: VOICE_STRANGER_THREAT | Voice audio: Hoa
+File: audio/SCENE_10_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chúng tôi biết một số thông tin riêng tư của bạn.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_L03 | Cảnh: SCENE_10 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI LẠ | Voice ID: VOICE_STRANGER_THREAT | Voice audio: Hoa
+File: audio/SCENE_10_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Nếu không muốn thông tin bị phát tán, hãy gửi thêm ảnh và thông tin cá nhân theo yêu cầu.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_10_L05 | Cảnh: SCENE_10 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI LẠ | Voice ID: VOICE_STRANGER_THREAT | Voice audio: Hoa
+File: audio/SCENE_10_L05.mp3
+[BAT_DAU_SAO_CHEP]
+Không được kể với bố mẹ hay bất kỳ ai. Nếu không, mọi chuyện sẽ tệ hơn!
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI GIẢ DANH MẸ (3 câu) ============
+
+Mã: SCENE_05_L01 | Cảnh: SCENE_05 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_MOM_AI | Voice audio: Hoa
+File: audio/SCENE_05_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Minh à, mẹ đây! Mẹ đang bận nên không tiện nói chuyện lâu.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_L02 | Cảnh: SCENE_05 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_MOM_AI | Voice audio: Hoa
+File: audio/SCENE_05_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Mẹ cần con mua giúp vài thẻ nạp điện thoại. Con mua rồi đọc mã cho mẹ nhé. Chuyện này đừng nói với bố.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_05_L04 | Cảnh: SCENE_05 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI GỌI | Voice ID: VOICE_CALLER_MOM_AI | Voice audio: Hoa
+File: audio/SCENE_05_L04.mp3
+[BAT_DAU_SAO_CHEP]
+Mẹ đang có việc bên ngoài. Con giúp mẹ nhanh nhé!
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI LẠ TRONG GAME (2 câu) ============
+
+Mã: SCENE_03_L01 | Cảnh: SCENE_03 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI LẠ | Voice ID: VOICE_STRANGER_GAME | Voice audio: Hoa
+File: audio/SCENE_03_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chào bạn! Bạn là người chơi may mắn. Nhận ngay 10.000 xu miễn phí và trang phục giới hạn!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_03_L03 | Cảnh: SCENE_03 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI LẠ | Voice ID: VOICE_STRANGER_GAME | Voice audio: Trang
+File: audio/SCENE_03_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Chỉ cần đăng nhập tài khoản game vào trang web này. Không mất tiền đâu!
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI TUYỂN DỤNG (3 câu) ============
+
+Mã: SCENE_08_L03 | Cảnh: SCENE_08 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI TUYỂN DỤNG | Voice ID: VOICE_RECRUITER | Voice audio: Phuong
+File: audio/SCENE_08_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Em chỉ cần đăng ký tài khoản, nộp 200.000 đồng phí kích hoạt và hoàn thành vài nhiệm vụ đơn giản.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_L05 | Cảnh: SCENE_08 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI TUYỂN DỤNG | Voice ID: VOICE_RECRUITER | Voice audio: Phuong
+File: audio/SCENE_08_L05.mp3
+[BAT_DAU_SAO_CHEP]
+Đúng rồi. Sau khi hoàn thành nhiệm vụ, em sẽ nhận lại tiền và hoa hồng.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_B_L01 | Cảnh: SCENE_08 | Nhánh: B | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI TUYỂN DỤNG | Voice ID: VOICE_RECRUITER | Voice audio: Phuong
+File: audio/SCENE_08_B_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Em chuyển thêm một khoản để mở khóa nhiệm vụ tiếp theo nhé!
+[KET_THUC_SAO_CHEP]
+
+============ NGƯỜI TƯ VẤN (1 câu) ============
+
+Mã: SCENE_07_L03 | Cảnh: SCENE_07 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: NGƯỜI TƯ VẤN | Voice ID: VOICE_ADVISOR | Voice audio: Phuong
+File: audio/SCENE_07_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Em chỉ cần gửi ảnh thẻ học sinh, thông tin cá nhân và đóng 100.000 đồng phí xử lý hồ sơ.
+[KET_THUC_SAO_CHEP]
+
+============ QUẢNG CÁO (2 câu) ============
+
+Mã: SCENE_04_L01 | Cảnh: SCENE_04 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: QUẢNG CÁO | Voice ID: VOICE_AD | Voice audio: Rowan Vietnamese High
+File: audio/SCENE_04_L01.mp3
+[BAT_DAU_SAO_CHEP]
+SIÊU SALE TẾT! Giảm 80% tất cả quà tặng. Chỉ còn 5 suất cuối cùng!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_08_L01 | Cảnh: SCENE_08 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: QUẢNG CÁO | Voice ID: VOICE_AD | Voice audio: Rowan Vietnamese High
+File: audio/SCENE_08_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Tuyển cộng tác viên online. Không cần kinh nghiệm. Làm tại nhà, thu nhập 500.000 đồng/ngày!
+[KET_THUC_SAO_CHEP]
+
+============ SHIPPER (3 câu) ============
+
+Mã: SCENE_01_L01 | Cảnh: SCENE_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: SHIPPER | Voice ID: VOICE_SHIPPER | Voice audio: Rowan Vietnamese High
+File: audio/SCENE_01_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chào em, anh là shipper. Anh có đơn hàng gửi đến nhà em. Nhưng đơn này đang bị lỗi phí giao hàng, em chuyển thêm 15.000 đồng vào tài khoản này nhé.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_L03 | Cảnh: SCENE_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: SHIPPER | Voice ID: VOICE_SHIPPER | Voice audio: Khoa
+File: audio/SCENE_01_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Đơn quà Tết đấy. Em chuyển nhanh giúp anh, không thì đơn bị hoàn. Anh gửi link thanh toán đây, em bấm vào nhé.
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_01_A_L02 | Cảnh: SCENE_01 | Nhánh: A | ĐÃ TÍCH HỢP
+Nhãn gốc: SHIPPER | Voice ID: VOICE_SHIPPER | Voice audio: Huy
+File: audio/SCENE_01_A_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Thôi được, anh kiểm tra lại.
+[KET_THUC_SAO_CHEP]
+
+============ THÔNG BÁO (1 câu) ============
+
+Mã: SCENE_07_L01 | Cảnh: SCENE_07 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: THÔNG BÁO | Voice ID: VOICE_NOTICE | Voice audio: Huy
+File: audio/SCENE_07_L01.mp3
+[BAT_DAU_SAO_CHEP]
+Chương trình Học bổng Tết yêu thương dành cho học sinh xuất sắc. Hỗ trợ 2.000.000 đồng. Đăng ký ngay hôm nay!
+[KET_THUC_SAO_CHEP]
+
+============ TIN NHẮN (3 câu) ============
+
+Mã: INTRO_01_L02 | Cảnh: INTRO_01 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: TIN NHẮN | Voice ID: VOICE_SMS | Voice audio: Thu
+File: audio/INTRO_01_L02.mp3
+[BAT_DAU_SAO_CHEP]
+Chúc mừng! Bạn nhận được lì xì may mắn 500.000 đồng từ ngân hàng. Nhấn vào liên kết để nhận ngay!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_L01 | Cảnh: SCENE_09 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: TIN NHẮN | Voice ID: VOICE_SMS | Voice audio: Thu
+File: audio/SCENE_09_L01.mp3
+[BAT_DAU_SAO_CHEP]
+CẢNH BÁO: Tài khoản của bạn sẽ bị khóa sau 10 phút. Nhấn vào liên kết để xác minh ngay!
+[KET_THUC_SAO_CHEP]
+
+Mã: SCENE_09_L03 | Cảnh: SCENE_09 | Nhánh: main | ĐÃ TÍCH HỢP
+Nhãn gốc: TIN NHẮN | Voice ID: VOICE_SMS | Voice audio: Thu
+File: audio/SCENE_09_L03.mp3
+[BAT_DAU_SAO_CHEP]
+Nếu không xác minh ngay, bạn sẽ mất quyền truy cập vĩnh viễn!
+[KET_THUC_SAO_CHEP]
+

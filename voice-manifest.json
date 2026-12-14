@@ -1,0 +1,1010 @@
+[
+  {
+    "scene_id": "CONTEXT_01",
+    "branch": "main",
+    "line_id": "CONTEXT_01_L01",
+    "speaker": "DẪN CHUYỆN",
+    "voice_id": "VOICE_NARRATOR",
+    "tts_text": "Những ngày giáp Tết, không khí trong nhà Minh rộn ràng hơn bao giờ hết. Bố mẹ đang tất bật trang trí đào, quất để đón một năm mới thật ấm áp.",
+    "audio_path": "audio/CONTEXT_01_L01.mp3"
+  },
+  {
+    "scene_id": "CONTEXT_02",
+    "branch": "main",
+    "line_id": "CONTEXT_02_L01",
+    "speaker": "DẪN CHUYỆN",
+    "voice_id": "VOICE_NARRATOR",
+    "tts_text": "Đây là Minh. Suốt nhiều tháng qua, Minh đã dành dụm được 1 triệu đồng tiền tiết kiệm với mong muốn tự tay mua một món quà Tết thật ý nghĩa dành tặng bố mẹ.",
+    "audio_path": "audio/CONTEXT_02_L01.mp3"
+  },
+  {
+    "scene_id": "CONTEXT_03",
+    "branch": "main",
+    "line_id": "CONTEXT_03_L01",
+    "speaker": "DẪN CHUYỆN",
+    "voice_id": "VOICE_NARRATOR",
+    "tts_text": "Với số tiền 1 triệu cùng chiếc điện thoại trên tay, Minh hào hứng bước ra phố — mà không ngờ rằng phía trước đang có rất nhiều cạm bẫy lừa đảo trực tuyến chờ sẵn.",
+    "audio_path": "audio/CONTEXT_03_L01.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "main",
+    "line_id": "INTRO_01_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Chúc mừng năm mới! Không biết hôm nay có ai lì xì mình không nhỉ?",
+    "audio_path": "audio/INTRO_01_L01.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "main",
+    "line_id": "INTRO_01_L02",
+    "speaker": "TIN NHẮN",
+    "voice_id": "VOICE_SMS",
+    "tts_text": "Chúc mừng! Bạn nhận được lì xì may mắn 500.000 đồng từ ngân hàng. Nhấn vào liên kết để nhận ngay!",
+    "audio_path": "audio/INTRO_01_L02.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "main",
+    "line_id": "INTRO_01_L03",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mới sáng mùng 1 Tết đã có thông báo gì thế này... Nhận lì xì may mắn 500k từ ngân hàng?",
+    "audio_path": "audio/INTRO_01_L03.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "A",
+    "line_id": "INTRO_01_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Khoan đã! Mình phải kiểm tra xem đây có phải thông báo chính thức không. Tự nhiên được tặng tiền mà lại phải nhấn vào một đường link lạ?",
+    "audio_path": "audio/INTRO_01_A_L01.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "A",
+    "line_id": "INTRO_01_A_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Chính xác! Không nên truy cập liên kết nhận tiền không rõ nguồn gốc. Hãy kiểm tra thông tin qua ứng dụng hoặc kênh chính thức của ngân hàng.",
+    "audio_path": "audio/INTRO_01_A_L02.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "B",
+    "line_id": "INTRO_01_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Ủa? Sao lại yêu cầu cả mật khẩu và mã xác minh nhỉ? Có gì đó không ổn...",
+    "audio_path": "audio/INTRO_01_B_L01.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "B",
+    "line_id": "INTRO_01_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đây có thể là trang giả mạo nhằm chiếm quyền truy cập tài khoản. Hãy đóng trang, không nhập thông tin và nhờ người lớn kiểm tra.",
+    "audio_path": "audio/INTRO_01_B_L02.mp3"
+  },
+  {
+    "scene_id": "INTRO_01",
+    "branch": "converge",
+    "line_id": "INTRO_01_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Đúng là không nên vội vàng chỉ vì một món quà miễn phí!",
+    "audio_path": "audio/INTRO_01_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "main",
+    "line_id": "SCENE_01_L01",
+    "speaker": "SHIPPER",
+    "voice_id": "VOICE_SHIPPER",
+    "tts_text": "Chào em, anh là shipper. Anh có đơn hàng gửi đến nhà em. Nhưng đơn này đang bị lỗi phí giao hàng, em chuyển thêm 15.000 đồng vào tài khoản này nhé.",
+    "audio_path": "audio/SCENE_01_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "main",
+    "line_id": "SCENE_01_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Nhưng em có đặt hàng gì đâu ạ?",
+    "audio_path": "audio/SCENE_01_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "main",
+    "line_id": "SCENE_01_L03",
+    "speaker": "SHIPPER",
+    "voice_id": "VOICE_SHIPPER",
+    "tts_text": "Đơn quà Tết đấy. Em chuyển nhanh giúp anh, không thì đơn bị hoàn. Anh gửi link thanh toán đây, em bấm vào nhé.",
+    "audio_path": "audio/SCENE_01_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "A",
+    "line_id": "SCENE_01_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Em sẽ kiểm tra lại với bố mẹ. Em không cung cấp mã xác minh qua điện thoại đâu ạ.",
+    "audio_path": "audio/SCENE_01_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "A",
+    "line_id": "SCENE_01_A_L02",
+    "speaker": "SHIPPER",
+    "voice_id": "VOICE_SHIPPER",
+    "tts_text": "Thôi được, anh kiểm tra lại.",
+    "audio_path": "audio/SCENE_01_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "A",
+    "line_id": "SCENE_01_A_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Rất tốt! Không cung cấp mã xác minh cho người lạ. Hãy kiểm tra đơn hàng bằng kênh chính thức.",
+    "audio_path": "audio/SCENE_01_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "B",
+    "line_id": "SCENE_01_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Sao trang này lại yêu cầu nhiều thông tin như vậy?",
+    "audio_path": "audio/SCENE_01_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "B",
+    "line_id": "SCENE_01_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Việc làm theo hướng dẫn có thể khiến thông tin cá nhân hoặc tài khoản của em bị đánh cắp. Hãy dừng lại và báo người lớn.",
+    "audio_path": "audio/SCENE_01_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_01",
+    "branch": "converge",
+    "line_id": "SCENE_01_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Từ giờ phải kiểm tra đơn hàng trước đã!",
+    "audio_path": "audio/SCENE_01_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "main",
+    "line_id": "SCENE_02_L01",
+    "speaker": "BẠN",
+    "voice_id": "VOICE_FRIEND_FAKE",
+    "tts_text": "Minh ơi! Tớ vừa đổi điện thoại nên không đăng nhập được. Cậu gửi tớ mã xác minh vừa gửi đến máy cậu được không?",
+    "audio_path": "audio/SCENE_02_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "main",
+    "line_id": "SCENE_02_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Ủa? Sao mã lại gửi về máy mình nhỉ?",
+    "audio_path": "audio/SCENE_02_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "main",
+    "line_id": "SCENE_02_L03",
+    "speaker": "BẠN",
+    "voice_id": "VOICE_FRIEND_FAKE",
+    "tts_text": "Nhanh lên! Tớ đang cần gấp, không có mã là mất tài khoản mất!",
+    "audio_path": "audio/SCENE_02_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "A",
+    "line_id": "SCENE_02_A_L01",
+    "speaker": "BẠN THẬT",
+    "voice_id": "VOICE_FRIEND_REAL",
+    "tts_text": "Ơ? Tớ có nhắn gì cho cậu đâu! Tài khoản của tớ hình như bị người khác chiếm rồi!",
+    "audio_path": "audio/SCENE_02_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "A",
+    "line_id": "SCENE_02_A_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "May mà mình gọi xác minh trước!",
+    "audio_path": "audio/SCENE_02_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "A",
+    "line_id": "SCENE_02_A_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Kẻ gian có thể giả danh người quen để lấy mã đăng nhập. Hãy xác minh bằng một kênh liên lạc khác.",
+    "audio_path": "audio/SCENE_02_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "B",
+    "line_id": "SCENE_02_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Khoan đã... Mã này dùng để đăng nhập tài khoản mà!",
+    "audio_path": "audio/SCENE_02_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "B",
+    "line_id": "SCENE_02_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Không chia sẻ mã xác minh cho bất kỳ ai, kể cả tài khoản mang tên người quen.",
+    "audio_path": "audio/SCENE_02_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_02",
+    "branch": "converge",
+    "line_id": "SCENE_02_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Thân thiết đến đâu cũng phải xác minh khi có yêu cầu bất thường!",
+    "audio_path": "audio/SCENE_02_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "main",
+    "line_id": "SCENE_03_L01",
+    "speaker": "NGƯỜI LẠ",
+    "voice_id": "VOICE_STRANGER_GAME",
+    "tts_text": "Chào bạn! Bạn là người chơi may mắn. Nhận ngay 10.000 xu miễn phí và trang phục giới hạn!",
+    "audio_path": "audio/SCENE_03_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "main",
+    "line_id": "SCENE_03_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Thật á? Mình đang cần xu để mua trang phục này!",
+    "audio_path": "audio/SCENE_03_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "main",
+    "line_id": "SCENE_03_L03",
+    "speaker": "NGƯỜI LẠ",
+    "voice_id": "VOICE_STRANGER_GAME",
+    "tts_text": "Chỉ cần đăng nhập tài khoản game vào trang web này. Không mất tiền đâu!",
+    "audio_path": "audio/SCENE_03_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "A",
+    "line_id": "SCENE_03_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Quà miễn phí mà phải đăng nhập vào trang lạ thì đáng nghi quá!",
+    "audio_path": "audio/SCENE_03_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "A",
+    "line_id": "SCENE_03_A_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Chính xác! Các chương trình tặng vật phẩm phải được kiểm tra qua kênh chính thức.",
+    "audio_path": "audio/SCENE_03_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "B",
+    "line_id": "SCENE_03_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Sao giao diện giống hệt game mà địa chỉ lại khác nhỉ?",
+    "audio_path": "audio/SCENE_03_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "B",
+    "line_id": "SCENE_03_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Trang giả mạo có thể được dùng để đánh cắp tài khoản và vật phẩm trong game.",
+    "audio_path": "audio/SCENE_03_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_03",
+    "branch": "converge",
+    "line_id": "SCENE_03_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mình thích chơi game, nhưng không thể vì một món quà mà đánh đổi tài khoản!",
+    "audio_path": "audio/SCENE_03_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "main",
+    "line_id": "SCENE_04_L01",
+    "speaker": "QUẢNG CÁO",
+    "voice_id": "VOICE_AD",
+    "tts_text": "SIÊU SALE TẾT! Giảm 80% tất cả quà tặng. Chỉ còn 5 suất cuối cùng!",
+    "audio_path": "audio/SCENE_04_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "main",
+    "line_id": "SCENE_04_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Wow! Món quà này bình thường tận 800.000 đồng, giờ chỉ còn 160.000 đồng!",
+    "audio_path": "audio/SCENE_04_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "main",
+    "line_id": "SCENE_04_L03",
+    "speaker": "NGƯỜI BÁN",
+    "voice_id": "VOICE_SELLER",
+    "tts_text": "Em chuyển khoản trước nhé. Chương trình chỉ còn vài phút. Bên chị không nhận thanh toán khi giao hàng.",
+    "audio_path": "audio/SCENE_04_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "A",
+    "line_id": "SCENE_04_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Em muốn kiểm tra cửa hàng trước khi đặt ạ.",
+    "audio_path": "audio/SCENE_04_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "A",
+    "line_id": "SCENE_04_A_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Rất tốt! Cần kiểm tra nguồn gốc cửa hàng, đánh giá đáng tin cậy, chính sách mua hàng và phương thức thanh toán.",
+    "audio_path": "audio/SCENE_04_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "B",
+    "line_id": "SCENE_04_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Em chuyển khoản rồi ạ. Bao giờ shop gửi hàng vậy chị?",
+    "audio_path": "audio/SCENE_04_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "B",
+    "line_id": "SCENE_04_B_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Ơ... Sao shop không trả lời nữa?",
+    "audio_path": "audio/SCENE_04_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "B",
+    "line_id": "SCENE_04_B_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đây là dấu hiệu cảnh báo lừa đảo mua bán. Đừng chuyển tiền vội chỉ vì quảng cáo giá rẻ hoặc thúc giục.",
+    "audio_path": "audio/SCENE_04_B_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_04",
+    "branch": "converge",
+    "line_id": "SCENE_04_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Món quà cho bố mẹ phải được chọn cẩn thận mới được!",
+    "audio_path": "audio/SCENE_04_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "main",
+    "line_id": "SCENE_05_L01",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_MOM_AI",
+    "tts_text": "Minh à, mẹ đây! Mẹ đang bận nên không tiện nói chuyện lâu.",
+    "audio_path": "audio/SCENE_05_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "main",
+    "line_id": "SCENE_05_L02",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_MOM_AI",
+    "tts_text": "Mẹ cần con mua giúp vài thẻ nạp điện thoại. Con mua rồi đọc mã cho mẹ nhé. Chuyện này đừng nói với bố.",
+    "audio_path": "audio/SCENE_05_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "main",
+    "line_id": "SCENE_05_L03",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Nhưng mẹ đang ở nhà mà?",
+    "audio_path": "audio/SCENE_05_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "main",
+    "line_id": "SCENE_05_L04",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_MOM_AI",
+    "tts_text": "Mẹ đang có việc bên ngoài. Con giúp mẹ nhanh nhé!",
+    "audio_path": "audio/SCENE_05_L04.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "A",
+    "line_id": "SCENE_05_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mẹ ơi, nãy có người gọi nói là mẹ và bảo con mua thẻ nạp!",
+    "audio_path": "audio/SCENE_05_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "A",
+    "line_id": "SCENE_05_A_L02",
+    "speaker": "MẸ",
+    "voice_id": "VOICE_MOM",
+    "tts_text": "Mẹ vẫn ở đây mà! Con làm đúng rồi, phải kiểm tra trước khi làm theo yêu cầu bất thường.",
+    "audio_path": "audio/SCENE_05_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "A",
+    "line_id": "SCENE_05_A_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Kẻ gian có thể giả giọng người thân bằng công nghệ AI. Hãy xác minh qua một kênh liên lạc đáng tin cậy.",
+    "audio_path": "audio/SCENE_05_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "B",
+    "line_id": "SCENE_05_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Sao mẹ lại yêu cầu con giữ bí mật với bố nhỉ?",
+    "audio_path": "audio/SCENE_05_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "B",
+    "line_id": "SCENE_05_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Yêu cầu chuyển tiền, mua thẻ hoặc giữ bí mật bất thường cần được xác minh với người thân.",
+    "audio_path": "audio/SCENE_05_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_05",
+    "branch": "converge",
+    "line_id": "SCENE_05_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Dù giọng nói có quen thuộc đến đâu, mình vẫn phải xác minh!",
+    "audio_path": "audio/SCENE_05_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "main",
+    "line_id": "SCENE_06_L01",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_POLICE_FAKE",
+    "tts_text": "Chúng tôi là cơ quan công an. Bố mẹ cháu đang liên quan đến một vụ việc nghiêm trọng.",
+    "audio_path": "audio/SCENE_06_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "main",
+    "line_id": "SCENE_06_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Dạ? Bố mẹ cháu ạ?",
+    "audio_path": "audio/SCENE_06_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "main",
+    "line_id": "SCENE_06_L03",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_POLICE_FAKE",
+    "tts_text": "Cháu cần cung cấp địa chỉ, thông tin gia đình và giữ bí mật. Không được kể với bất kỳ ai.",
+    "audio_path": "audio/SCENE_06_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "main",
+    "line_id": "SCENE_06_L04",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Nhưng cháu không biết chuyện gì đang xảy ra...",
+    "audio_path": "audio/SCENE_06_L04.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "main",
+    "line_id": "SCENE_06_L05",
+    "speaker": "NGƯỜI GỌI",
+    "voice_id": "VOICE_CALLER_POLICE_FAKE",
+    "tts_text": "Nếu không hợp tác, gia đình cháu sẽ gặp rắc rối!",
+    "audio_path": "audio/SCENE_06_L05.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "A",
+    "line_id": "SCENE_06_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Cháu sẽ trao đổi với bố mẹ trước. Cháu không cung cấp thông tin gia đình qua cuộc gọi này.",
+    "audio_path": "audio/SCENE_06_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "A",
+    "line_id": "SCENE_06_A_L02",
+    "speaker": "BỐ",
+    "voice_id": "VOICE_DAD",
+    "tts_text": "Con làm đúng rồi. Cơ quan chức năng không yêu cầu trẻ em tự giải quyết những việc như vậy qua điện thoại.",
+    "audio_path": "audio/SCENE_06_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "A",
+    "line_id": "SCENE_06_A_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Không cung cấp thông tin cá nhân, không làm theo yêu cầu đe dọa và hãy nhờ người lớn xác minh.",
+    "audio_path": "audio/SCENE_06_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "B",
+    "line_id": "SCENE_06_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Cháu... cháu phải làm gì ạ?",
+    "audio_path": "audio/SCENE_06_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "B",
+    "line_id": "SCENE_06_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đe dọa, gây hoảng sợ và yêu cầu giữ bí mật là dấu hiệu đáng ngờ. Em không phải tự giải quyết việc này.",
+    "audio_path": "audio/SCENE_06_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_06",
+    "branch": "converge",
+    "line_id": "SCENE_06_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Có chuyện gì cũng phải nói với bố mẹ hoặc người lớn đáng tin cậy!",
+    "audio_path": "audio/SCENE_06_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "main",
+    "line_id": "SCENE_07_L01",
+    "speaker": "THÔNG BÁO",
+    "voice_id": "VOICE_NOTICE",
+    "tts_text": "Chương trình Học bổng Tết yêu thương dành cho học sinh xuất sắc. Hỗ trợ 2.000.000 đồng. Đăng ký ngay hôm nay!",
+    "audio_path": "audio/SCENE_07_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "main",
+    "line_id": "SCENE_07_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Học bổng 2 triệu đồng? Nếu nhận được thì mình có thể mua quà cho bố mẹ!",
+    "audio_path": "audio/SCENE_07_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "main",
+    "line_id": "SCENE_07_L03",
+    "speaker": "NGƯỜI TƯ VẤN",
+    "voice_id": "VOICE_ADVISOR",
+    "tts_text": "Em chỉ cần gửi ảnh thẻ học sinh, thông tin cá nhân và đóng 100.000 đồng phí xử lý hồ sơ.",
+    "audio_path": "audio/SCENE_07_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "A",
+    "line_id": "SCENE_07_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Em sẽ hỏi cô giáo chủ nhiệm trước ạ.",
+    "audio_path": "audio/SCENE_07_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "A",
+    "line_id": "SCENE_07_A_L02",
+    "speaker": "GIÁO VIÊN",
+    "voice_id": "VOICE_TEACHER",
+    "tts_text": "Cô chưa nhận được thông báo nào về chương trình này. Em đừng gửi thông tin cá nhân nhé.",
+    "audio_path": "audio/SCENE_07_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "A",
+    "line_id": "SCENE_07_A_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Học bổng đáng tin cậy cần có đơn vị tổ chức và thông tin xác minh rõ ràng. Hãy hỏi nhà trường trước.",
+    "audio_path": "audio/SCENE_07_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "B",
+    "line_id": "SCENE_07_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Sao lại yêu cầu cả thông tin gia đình nữa?",
+    "audio_path": "audio/SCENE_07_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "B",
+    "line_id": "SCENE_07_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Việc cung cấp dữ liệu học sinh cho đơn vị không rõ ràng có thể gây mất an toàn thông tin.",
+    "audio_path": "audio/SCENE_07_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_07",
+    "branch": "converge",
+    "line_id": "SCENE_07_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mình sẽ không đánh đổi thông tin cá nhân chỉ để nhận một suất học bổng!",
+    "audio_path": "audio/SCENE_07_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "main",
+    "line_id": "SCENE_08_L01",
+    "speaker": "QUẢNG CÁO",
+    "voice_id": "VOICE_AD",
+    "tts_text": "Tuyển cộng tác viên online. Không cần kinh nghiệm. Làm tại nhà, thu nhập 500.000 đồng/ngày!",
+    "audio_path": "audio/SCENE_08_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "main",
+    "line_id": "SCENE_08_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Công việc này có vẻ phù hợp với mình!",
+    "audio_path": "audio/SCENE_08_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "main",
+    "line_id": "SCENE_08_L03",
+    "speaker": "NGƯỜI TUYỂN DỤNG",
+    "voice_id": "VOICE_RECRUITER",
+    "tts_text": "Em chỉ cần đăng ký tài khoản, nộp 200.000 đồng phí kích hoạt và hoàn thành vài nhiệm vụ đơn giản.",
+    "audio_path": "audio/SCENE_08_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "main",
+    "line_id": "SCENE_08_L04",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Có phải nạp tiền trước không ạ?",
+    "audio_path": "audio/SCENE_08_L04.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "main",
+    "line_id": "SCENE_08_L05",
+    "speaker": "NGƯỜI TUYỂN DỤNG",
+    "voice_id": "VOICE_RECRUITER",
+    "tts_text": "Đúng rồi. Sau khi hoàn thành nhiệm vụ, em sẽ nhận lại tiền và hoa hồng.",
+    "audio_path": "audio/SCENE_08_L05.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "A",
+    "line_id": "SCENE_08_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Em xin phép không tham gia. Em sẽ kiểm tra công việc với gia đình trước.",
+    "audio_path": "audio/SCENE_08_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "A",
+    "line_id": "SCENE_08_A_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Việc làm yêu cầu nộp tiền trước hoặc cung cấp mã xác minh là dấu hiệu cần cảnh giác.",
+    "audio_path": "audio/SCENE_08_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "B",
+    "line_id": "SCENE_08_B_L01",
+    "speaker": "NGƯỜI TUYỂN DỤNG",
+    "voice_id": "VOICE_RECRUITER",
+    "tts_text": "Em chuyển thêm một khoản để mở khóa nhiệm vụ tiếp theo nhé!",
+    "audio_path": "audio/SCENE_08_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "B",
+    "line_id": "SCENE_08_B_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Ủa? Sao cứ phải nộp thêm tiền vậy?",
+    "audio_path": "audio/SCENE_08_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "B",
+    "line_id": "SCENE_08_B_L03",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đây có thể là hình thức lừa đảo nhiệm vụ. Hãy dừng giao dịch và báo người lớn.",
+    "audio_path": "audio/SCENE_08_B_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "branch": "converge",
+    "line_id": "SCENE_08_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Không có công việc nào đáng để mình mạo hiểm thông tin và tiền bạc như vậy!",
+    "audio_path": "audio/SCENE_08_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "main",
+    "line_id": "SCENE_09_L01",
+    "speaker": "TIN NHẮN",
+    "voice_id": "VOICE_SMS",
+    "tts_text": "CẢNH BÁO: Tài khoản của bạn sẽ bị khóa sau 10 phút. Nhấn vào liên kết để xác minh ngay!",
+    "audio_path": "audio/SCENE_09_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "main",
+    "line_id": "SCENE_09_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Ơ? Tài khoản của mình sắp bị khóa sao?",
+    "audio_path": "audio/SCENE_09_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "main",
+    "line_id": "SCENE_09_L03",
+    "speaker": "TIN NHẮN",
+    "voice_id": "VOICE_SMS",
+    "tts_text": "Nếu không xác minh ngay, bạn sẽ mất quyền truy cập vĩnh viễn!",
+    "audio_path": "audio/SCENE_09_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "A",
+    "line_id": "SCENE_09_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Không có thông báo khóa tài khoản nào cả. Hóa ra tin nhắn kia rất đáng ngờ!",
+    "audio_path": "audio/SCENE_09_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "A",
+    "line_id": "SCENE_09_A_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Kẻ gian thường tạo cảm giác khẩn cấp để khiến nạn nhân hành động thiếu suy nghĩ.",
+    "audio_path": "audio/SCENE_09_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "B",
+    "line_id": "SCENE_09_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Trang này giống thật quá... Nhưng địa chỉ lại lạ!",
+    "audio_path": "audio/SCENE_09_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "B",
+    "line_id": "SCENE_09_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đây có thể là trang giả mạo nhằm thu thập thông tin đăng nhập. Hãy đóng trang và kiểm tra bằng ứng dụng chính thức.",
+    "audio_path": "audio/SCENE_09_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "branch": "converge",
+    "line_id": "SCENE_09_CONV_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Không để sự vội vàng khiến mình mắc bẫy!",
+    "audio_path": "audio/SCENE_09_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "main",
+    "line_id": "SCENE_10_L01",
+    "speaker": "NGƯỜI LẠ",
+    "voice_id": "VOICE_STRANGER_THREAT",
+    "tts_text": "Chúng tôi biết một số thông tin riêng tư của bạn.",
+    "audio_path": "audio/SCENE_10_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "main",
+    "line_id": "SCENE_10_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Bạn là ai? Sao lại biết những chuyện này?",
+    "audio_path": "audio/SCENE_10_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "main",
+    "line_id": "SCENE_10_L03",
+    "speaker": "NGƯỜI LẠ",
+    "voice_id": "VOICE_STRANGER_THREAT",
+    "tts_text": "Nếu không muốn thông tin bị phát tán, hãy gửi thêm ảnh và thông tin cá nhân theo yêu cầu.",
+    "audio_path": "audio/SCENE_10_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "main",
+    "line_id": "SCENE_10_L04",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mình phải làm sao bây giờ...",
+    "audio_path": "audio/SCENE_10_L04.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "main",
+    "line_id": "SCENE_10_L05",
+    "speaker": "NGƯỜI LẠ",
+    "voice_id": "VOICE_STRANGER_THREAT",
+    "tts_text": "Không được kể với bố mẹ hay bất kỳ ai. Nếu không, mọi chuyện sẽ tệ hơn!",
+    "audio_path": "audio/SCENE_10_L05.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "A",
+    "line_id": "SCENE_10_A_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Bố mẹ ơi, con đang gặp một chuyện không ổn trên mạng. Con cần bố mẹ giúp đỡ.",
+    "audio_path": "audio/SCENE_10_A_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "A",
+    "line_id": "SCENE_10_A_L02",
+    "speaker": "MẸ",
+    "voice_id": "VOICE_MOM",
+    "tts_text": "Con cứ bình tĩnh. Con không phải tự giải quyết chuyện này một mình.",
+    "audio_path": "audio/SCENE_10_A_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "A",
+    "line_id": "SCENE_10_A_L03",
+    "speaker": "BỐ",
+    "voice_id": "VOICE_DAD",
+    "tts_text": "Việc đe dọa người khác là sai. Bố mẹ sẽ cùng con xử lý.",
+    "audio_path": "audio/SCENE_10_A_L03.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "A",
+    "line_id": "SCENE_10_A_L04",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Em không có lỗi khi bị đe dọa. Không gửi thêm thông tin, không làm theo yêu cầu và hãy tìm sự giúp đỡ từ người lớn đáng tin cậy.",
+    "audio_path": "audio/SCENE_10_A_L04.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "B",
+    "line_id": "SCENE_10_B_L01",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Mình sợ quá... Mình không biết phải nói với ai.",
+    "audio_path": "audio/SCENE_10_B_L01.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "B",
+    "line_id": "SCENE_10_B_L02",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Đừng tự trách bản thân. Người đe dọa em mới là người có hành vi sai trái. Em có thể dừng liên lạc và tìm người lớn đáng tin cậy để được giúp đỡ.",
+    "audio_path": "audio/SCENE_10_B_L02.mp3"
+  },
+  {
+    "scene_id": "SCENE_10",
+    "branch": "converge",
+    "line_id": "SCENE_10_CONV_L01",
+    "speaker": "DẪN CHUYỆN",
+    "voice_id": "VOICE_NARRATOR",
+    "tts_text": "Minh quyết định kể toàn bộ sự việc với bố mẹ.",
+    "audio_path": "audio/SCENE_10_CONV_L01.mp3"
+  },
+  {
+    "scene_id": "ENDING_01",
+    "branch": "main",
+    "line_id": "ENDING_01_L01",
+    "speaker": "MẸ",
+    "voice_id": "VOICE_MOM",
+    "tts_text": "Năm nay con có vẻ trưởng thành hơn nhiều rồi đấy!",
+    "audio_path": "audio/ENDING_01_L01.mp3"
+  },
+  {
+    "scene_id": "ENDING_01",
+    "branch": "main",
+    "line_id": "ENDING_01_L02",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Con nhận ra rằng trên mạng có rất nhiều điều thú vị, nhưng cũng có những người lợi dụng sự tin tưởng và thiếu cảnh giác của chúng ta.",
+    "audio_path": "audio/ENDING_01_L02.mp3"
+  },
+  {
+    "scene_id": "ENDING_01",
+    "branch": "main",
+    "line_id": "ENDING_01_L03",
+    "speaker": "BỐ",
+    "voice_id": "VOICE_DAD",
+    "tts_text": "Điều quan trọng không phải là con luôn đưa ra lựa chọn hoàn hảo, mà là biết dừng lại, kiểm tra và tìm sự giúp đỡ khi cần.",
+    "audio_path": "audio/ENDING_01_L03.mp3"
+  },
+  {
+    "scene_id": "ENDING_01",
+    "branch": "main",
+    "line_id": "ENDING_01_L04",
+    "speaker": "MINH",
+    "voice_id": "VOICE_MINH",
+    "tts_text": "Con sẽ nhớ ba điều: Không vội tin, không tùy tiện chia sẻ thông tin và luôn hỏi người lớn khi gặp chuyện đáng ngờ!",
+    "audio_path": "audio/ENDING_01_L04.mp3"
+  },
+  {
+    "scene_id": "ENDING_01",
+    "branch": "main",
+    "line_id": "ENDING_01_L05",
+    "speaker": "HỆ THỐNG",
+    "voice_id": "VOICE_SYSTEM",
+    "tts_text": "Bạn không cần phải biết tất cả mọi thứ để tự bảo vệ mình. Chỉ cần biết dừng lại, suy nghĩ và tìm đúng người giúp đỡ.",
+    "audio_path": "audio/ENDING_01_L05.mp3"
+  }
+]

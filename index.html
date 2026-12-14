@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf4e6">
+    <meta name="description" content="Phim tương tác giáo dục về an toàn trên mạng trong dịp Tết.">
+    <title>Tết An Toàn – Đừng Để Mất Tết</title>
+    <link rel="stylesheet" href="styles.css?v=20261214-audio-order">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Tết An Toàn – Trang đầu">
+          <span class="brand-mark" aria-hidden="true">✿</span>
+          <span><strong>TẾT AN TOÀN</strong><small>ĐỪNG ĐỂ MẤT TẾT</small></span>
+        </a>
+        <div class="sound-tools" aria-label="Điều khiển âm thanh">
+          <button id="mute-button" class="quiet-button" type="button" aria-pressed="false">Âm thanh: bật</button>
+          <label class="volume-control" for="volume-range">
+            <span>Âm lượng</span>
+            <input id="volume-range" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Âm lượng giọng nói">
+          </label>
+          <label id="speed-control" class="speed-control" for="speed-range">
+            <span>Tốc độ thoại</span>
+            <input id="speed-range" type="range" min="1" max="1.3" step="0.05" value="1" aria-label="Tốc độ phát lời thoại">
+            <output id="speed-value" for="speed-range" aria-live="polite">1×</output>
+          </label>
+        </div>
+      </header>
+
+      <section id="welcome-screen" class="welcome-card">
+        <div class="welcome-copy">
+          <p class="eyebrow">PHIM TƯƠNG TÁC · 15 PHÂN CẢNH</p>
+          <h1>TẾT AN TOÀN<br><span>ĐỪNG ĐỂ MẤT TẾT</span></h1>
+          <p>Đồng hành cùng Minh qua những tình huống đáng ngờ trên mạng và qua điện thoại.</p>
+          <p class="welcome-hint">Phim tự chạy. Khi đến điểm lựa chọn, hãy chọn A hoặc B để xem điều gì xảy ra.</p>
+          <p class="welcome-music-hint">Nếu trình duyệt chặn nhạc tự phát, hãy bấm hoặc chạm một lần vào trang.</p>
+          <button id="start-button" class="primary-button" type="button">Bắt đầu hành trình <span aria-hidden="true">→</span></button>
+        </div>
+        <img class="welcome-art" src="assets/home-newyear.jpg" alt="Minh cùng bố mẹ chuẩn bị đón Tết">
+      </section>
+
+      <section id="game-screen" class="game-screen" hidden>
+        <div class="scene-heading">
+          <div>
+            <p id="scene-counter" class="eyebrow">PHÂN CẢNH 1 / 15</p>
+            <h1 id="scene-title"></h1>
+          </div>
+          <div class="scene-actions">
+            <div class="wallet-chip" aria-live="polite" aria-label="Quỹ quà Tết còn lại">
+              <span class="wallet-label">QUỸ QUÀ TẾT CÒN</span>
+              <strong id="wallet-balance">1.000.000đ</strong>
+              <small id="wallet-warning" hidden>Có lựa chọn rủi ro · nhờ bố mẹ kiểm tra</small>
+            </div>
+            <button id="restart-button" class="quiet-button restart-button" type="button" title="Chơi lại từ đầu">↻ <span>Chơi lại</span></button>
+          </div>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Tiến độ câu chuyện" aria-valuemin="0" aria-valuemax="15" aria-valuenow="1"><span id="progress-fill"></span></div>
+
+        <article class="story-stage" aria-label="Cảnh phim">
+          <img id="scene-art" class="scene-art" src="assets/home-newyear.jpg" alt="Minh trong không khí ngày Tết">
+          <div class="stage-shade" aria-hidden="true"></div>
+          <div id="outcome-card" class="outcome-card" hidden aria-live="polite">
+            <p id="outcome-title" class="outcome-title"></p>
+            <strong id="outcome-amount" class="outcome-amount"></strong>
+            <p id="outcome-balance" class="outcome-balance"></p>
+            <small id="outcome-note" class="outcome-note"></small>
+          </div>
+          <div id="dialogue-card" class="dialogue-card" aria-live="polite" aria-atomic="true">
+            <p id="speaker-name" class="speaker-name"></p>
+            <p id="dialogue-text" class="dialogue-text"></p>
+          </div>
+          <div id="choice-panel" class="choice-panel" hidden>
+            <p class="choice-prompt">Minh nên làm gì?</p>
+            <div id="choice-buttons" class="choice-buttons"></div>
+          </div>
+          <div id="end-card" class="end-card" hidden>
+            <p class="eyebrow">HÀNH TRÌNH ĐÃ KHÉP LẠI</p>
+            <h2>TẾT AN TOÀN – LƯỚT MẠNG THÔNG MINH</h2>
+            <section class="money-summary" aria-label="Tổng kết quỹ quà Tết của Minh">
+              <div class="money-row"><span>Tiền tiết kiệm ban đầu</span><strong id="ending-starting">1.000.000đ</strong></div>
+              <div class="money-row"><span>Khoản rủi ro có số tiền rõ</span><strong id="ending-known-loss">0đ</strong></div>
+              <div class="money-row"><span id="ending-gift-name">Giỏ quà tặng bố mẹ (trái cây, bánh kẹo)</span><strong id="ending-gift">160.000đ</strong></div>
+              <div class="money-row money-final"><span>Còn lại sau khi tặng quà</span><strong id="ending-left">840.000đ</strong></div>
+              <p id="ending-note" class="ending-note"></p>
+            </section>
+            <button id="play-again-button" class="primary-button" type="button">Xem lại câu chuyện <span aria-hidden="true">↻</span></button>
+          </div>
+        </article>
+
+        <footer class="player-bar">
+          <p id="audio-status" class="audio-status" aria-live="polite">Âm thanh sẽ phát nếu có file MP3.</p>
+          <button id="next-button" class="next-button" type="button">Bỏ qua câu <span aria-hidden="true">→</span></button>
+        </footer>
+      </section>
+      <p class="footer-note">Một câu chuyện tương tác về cách dừng lại, kiểm tra và tìm người lớn giúp đỡ.</p>
+    </main>
+    <audio id="voice-player" preload="auto"></audio>
+    <audio id="ambient-player" preload="none" loop></audio>
+    <audio id="sfx-player" preload="none"></audio>
+    <audio id="bgm-player" preload="auto" loop></audio>
+    <audio id="applause-player" preload="auto"></audio>
+    <script src="game.js?v=20261215-audio-cache-refresh" defer></script>
+    <aside id="cat-chat" class="cat-chat" aria-label="Trợ lý an toàn Mèo Miu">
+      <section id="cat-chat-panel" class="cat-chat-panel" aria-labelledby="cat-chat-title" hidden>
+        <header class="cat-chat-header">
+          <span class="cat-avatar cat-avatar-small" aria-hidden="true">🐱</span>
+          <div><strong id="cat-chat-title">Mèo Miu</strong><small>Trợ lý an toàn mạng</small></div>
+          <button id="cat-chat-close" class="cat-chat-close" type="button" aria-label="Đóng trò chuyện">×</button>
+        </header>
+        <p class="cat-chat-privacy">Chat chạy ngay trên thiết bị. Đừng gửi tên đầy đủ, địa chỉ, ảnh, mật khẩu hay mã OTP.</p>
+        <div id="cat-chat-messages" class="cat-chat-messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
+        <div class="cat-chat-suggestions" aria-label="Câu hỏi gợi ý">
+          <button type="button" data-chat-prompt="Em lỡ bấm vào đường link lạ, em nên làm gì?">Lỡ bấm link lạ</button>
+          <button type="button" data-chat-prompt="Có người đang đe dọa em trên mạng.">Em bị đe dọa</button>
+          <button type="button" data-chat-prompt="Em đã gửi mã OTP cho người lạ.">Đã gửi mã OTP</button>
+        </div>
+        <form id="cat-chat-form" class="cat-chat-form">
+          <label class="visually-hidden" for="cat-chat-input">Viết điều em muốn hỏi Mèo Miu</label>
+          <input id="cat-chat-input" name="message" type="text" maxlength="500" autocomplete="off" placeholder="Em đang gặp chuyện gì?" required>
+          <button type="submit" aria-label="Gửi tin nhắn">Gửi</button>
+        </form>
+        <small class="cat-chat-limit">Mèo Miu dùng các hướng dẫn có sẵn, không thay thế người lớn hỗ trợ trực tiếp.</small>
+      </section>
+      <button id="cat-chat-toggle" class="cat-chat-toggle" type="button" aria-expanded="false" aria-controls="cat-chat-panel" aria-label="Mở trợ lý Mèo Miu">
+        <span class="cat-avatar" aria-hidden="true">🐱</span><span class="cat-chat-toggle-label">Hỏi Mèo Miu</span>
+      </button>
+    </aside>
+    <script src="chatbot.js" defer></script>
+  </body>
+</html>

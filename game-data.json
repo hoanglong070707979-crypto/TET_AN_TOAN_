@@ -1,0 +1,241 @@
+{
+  "title": "TẾT AN TOÀN – ĐỪNG ĐỂ MẤT TẾT",
+  "scenes": [
+    {
+      "scene_id": "CONTEXT_01",
+      "title": "Cảnh 1 – Gia đình chuẩn bị đón Tết",
+      "next": "CONTEXT_02",
+      "background": "assets/home-newyear.jpg",
+      "choices": [],
+      "ambience": "audio/ambience/family-home.wav"
+    },
+    {
+      "scene_id": "CONTEXT_02",
+      "title": "Cảnh 2 – Số tiền 1 triệu tiết kiệm & ước muốn tặng quà",
+      "next": "CONTEXT_03",
+      "background": "assets/bedroom-wish.jpg",
+      "choices": [],
+      "ambience": "audio/ambience/morning-bedroom.wav"
+    },
+    {
+      "scene_id": "CONTEXT_03",
+      "title": "Cảnh 3 – Bước ra phố bắt đầu hành trình",
+      "next": "INTRO_01",
+      "background": "assets/tet-street.jpg",
+      "choices": [],
+      "ambience": "audio/ambience/tet-street.wav"
+    },
+    {
+      "scene_id": "INTRO_01",
+      "title": "PHẦN MỞ ĐẦU – MỘT CÁI TẾT ĐẶC BIỆT",
+      "next": "SCENE_01",
+      "background": "assets/bo-tranh/page-01.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Kiểm tra kỹ tin nhắn, không nhấn vào liên kết lạ."
+        },
+        {
+          "key": "B",
+          "label": "Nhấn vào liên kết để nhận tiền ngay."
+        }
+      ],
+      "ambience": "audio/ambience/morning-bedroom.wav"
+    },
+    {
+      "scene_id": "SCENE_01",
+      "title": "TÌNH HUỐNG 01 – SHIPPER VÀ ĐƠN HÀNG BẤT NGỜ",
+      "next": "SCENE_02",
+      "background": "assets/bo-tranh/page-02.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Không cung cấp mã xác minh, kiểm tra đơn hàng qua người thân hoặc ứng dụng mua sắm chính thức."
+        },
+        {
+          "key": "B",
+          "label": "Làm theo hướng dẫn, bấm liên kết và cung cấp mã xác minh."
+        }
+      ],
+      "ambience": "audio/ambience/family-home.wav"
+    },
+    {
+      "scene_id": "SCENE_02",
+      "title": "TÌNH HUỐNG 02 – NGƯỜI BẠN XIN MÃ XÁC MINH",
+      "next": "SCENE_03",
+      "background": "assets/bo-tranh/page-03.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Gọi trực tiếp cho bạn qua số điện thoại đã biết để xác minh."
+        },
+        {
+          "key": "B",
+          "label": "Gửi mã xác minh ngay vì nghĩ đó là bạn thân."
+        }
+      ],
+      "ambience": "audio/ambience/morning-bedroom.wav"
+    },
+    {
+      "scene_id": "SCENE_03",
+      "title": "TÌNH HUỐNG 03 – MÓN QUÀ MIỄN PHÍ TRONG GAME",
+      "next": "SCENE_04",
+      "background": "assets/bo-tranh/page-04.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Từ chối liên kết lạ, kiểm tra chương trình khuyến mãi trong kênh chính thức của trò chơi."
+        },
+        {
+          "key": "B",
+          "label": "Đăng nhập vào trang web được gửi để nhận quà."
+        }
+      ],
+      "ambience": "audio/ambience/internet-cafe.wav"
+    },
+    {
+      "scene_id": "SCENE_04",
+      "title": "TÌNH HUỐNG 04 – CỬA HÀNG QUÀ TẾT GIÁ RẺ BẤT NGỜ",
+      "next": "SCENE_05",
+      "background": "assets/bo-tranh/page-09.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Kiểm tra đánh giá, thông tin cửa hàng và hỏi ý kiến bố mẹ trước khi mua.",
+          "background": "assets/bo-tranh/page-10.jpg",
+          "background_alt": "Minh chọn kiểm tra cửa hàng và giữ an toàn cho số tiền của mình."
+        },
+        {
+          "key": "B",
+          "label": "Chuyển khoản ngay vì sợ hết hàng.",
+          "background": "assets/bo-tranh/page-11.jpg",
+          "background_alt": "Minh phát hiện mình đã chuyển tiền cho cửa hàng không đáng tin."
+        }
+      ],
+      "ambience": "audio/ambience/shop.wav"
+    },
+    {
+      "scene_id": "SCENE_05",
+      "title": "TÌNH HUỐNG 05 – CUỘC GỌI GIẢ DANH NGƯỜI THÂN",
+      "next": "SCENE_06",
+      "background": "assets/bo-tranh/page-08.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Ngắt cuộc gọi và kiểm tra trực tiếp với mẹ qua số điện thoại quen thuộc."
+        },
+        {
+          "key": "B",
+          "label": "Làm theo yêu cầu vì tin rằng đó là mẹ."
+        }
+      ],
+      "ambience": "audio/ambience/family-home.wav"
+    },
+    {
+      "scene_id": "SCENE_06",
+      "title": "TÌNH HUỐNG 06 – CUỘC GỌI GIẢ DANH CÔNG AN",
+      "next": "SCENE_07",
+      "background": "assets/bo-tranh/page-07.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Không cung cấp thông tin, kết thúc cuộc gọi và báo ngay cho bố mẹ."
+        },
+        {
+          "key": "B",
+          "label": "Hoảng sợ, làm theo yêu cầu và giữ bí mật."
+        }
+      ],
+      "ambience": "audio/ambience/family-home.wav"
+    },
+    {
+      "scene_id": "SCENE_07",
+      "title": "TÌNH HUỐNG 07 – HỌC BỔNG TẾT TOÀN QUỐC",
+      "next": "SCENE_08",
+      "background": "assets/bo-tranh/page-12.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Kiểm tra thông báo qua nhà trường, giáo viên hoặc đơn vị tổ chức chính thức."
+        },
+        {
+          "key": "B",
+          "label": "Gửi ảnh thẻ học sinh và đóng phí ngay để giữ suất."
+        }
+      ],
+      "ambience": "audio/ambience/school-yard.wav"
+    },
+    {
+      "scene_id": "SCENE_08",
+      "title": "TÌNH HUỐNG 08 – VIỆC NHẸ LƯƠNG CAO",
+      "next": "SCENE_09",
+      "background": "assets/bo-tranh/page-13.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Không nộp tiền, không cung cấp mã xác minh và hỏi ý kiến người lớn."
+        },
+        {
+          "key": "B",
+          "label": "Đóng phí kích hoạt để bắt đầu công việc."
+        }
+      ],
+      "ambience": "audio/ambience/cafe.wav"
+    },
+    {
+      "scene_id": "SCENE_09",
+      "title": "TÌNH HUỐNG 09 – TÀI KHOẢN SẮP BỊ KHÓA",
+      "next": "SCENE_10",
+      "background": "assets/bo-tranh/page-06.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Không nhấn vào liên kết, tự mở ứng dụng chính thức để kiểm tra thông báo."
+        },
+        {
+          "key": "B",
+          "label": "Nhấn vào liên kết trong tin nhắn để xác minh ngay."
+        }
+      ],
+      "ambience": "audio/ambience/morning-bedroom.wav"
+    },
+    {
+      "scene_id": "SCENE_10",
+      "title": "TÌNH HUỐNG 10 – LỜI ĐE DỌA TRÊN MẠNG",
+      "next": "ENDING_01",
+      "background": "assets/bo-tranh/page-14.jpg",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Không làm theo yêu cầu, lưu lại bằng chứng và báo ngay cho bố mẹ hoặc người lớn đáng tin cậy."
+        },
+        {
+          "key": "B",
+          "label": "Vì sợ hãi, tiếp tục trả lời và làm theo yêu cầu của người lạ."
+        }
+      ],
+      "ambience": "audio/ambience/morning-bedroom.wav"
+    },
+    {
+      "scene_id": "ENDING_01",
+      "title": "PHẦN KẾT – TẾT AN TOÀN, NIỀM VUI TRỌN VẸN",
+      "next": "END",
+      "background": "assets/family-gift.jpg",
+      "choices": [],
+      "ambience": "audio/ambience/tet-ending-chimes.wav"
+    }
+  ],
+  "budget": {
+    "starting_savings": 1000000,
+    "ending_gift_name": "Giỏ quà Tết nhỏ gồm trái cây và bánh kẹo",
+    "ending_gift_cost": 160000,
+    "known_losses": {
+      "SCENE_01:B": 15000,
+      "SCENE_04:B": 160000,
+      "SCENE_07:B": 100000,
+      "SCENE_08:B": 200000
+    },
+    "accounting_note": "Số dư trừ các khoản có số tiền rõ trong kịch bản; các khoản không nêu mức tiền chưa được tính.",
+    "risk_note": "Đã chọn ít nhất một hướng rủi ro. Hãy cùng bố mẹ kiểm tra số dư thực tế và các giao dịch."
+  }
+}

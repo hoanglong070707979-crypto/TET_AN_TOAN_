@@ -1,0 +1,21 @@
+{
+  "VOICE_NARRATOR": {"voice": "vi-VN-HoaiMyNeural", "rate": "-5%", "pitch": "-2Hz"},
+  "VOICE_MINH": {"voice": "vi-VN-NamMinhNeural", "rate": "+7%", "pitch": "+8Hz"},
+  "VOICE_SYSTEM": {"voice": "vi-VN-HoaiMyNeural", "rate": "+0%", "pitch": "+0Hz"},
+  "VOICE_SMS": {"voice": "vi-VN-HoaiMyNeural", "rate": "+10%", "pitch": "+4Hz"},
+  "VOICE_SHIPPER": {"voice": "vi-VN-NamMinhNeural", "rate": "+14%", "pitch": "+1Hz"},
+  "VOICE_FRIEND_FAKE": {"voice": "vi-VN-NamMinhNeural", "rate": "+10%", "pitch": "+10Hz"},
+  "VOICE_FRIEND_REAL": {"voice": "vi-VN-NamMinhNeural", "rate": "+2%", "pitch": "+7Hz"},
+  "VOICE_STRANGER_GAME": {"voice": "vi-VN-NamMinhNeural", "rate": "+8%", "pitch": "+5Hz"},
+  "VOICE_AD": {"voice": "vi-VN-HoaiMyNeural", "rate": "+18%", "pitch": "+5Hz"},
+  "VOICE_SELLER": {"voice": "vi-VN-HoaiMyNeural", "rate": "+12%", "pitch": "+2Hz"},
+  "VOICE_CALLER_MOM_AI": {"voice": "vi-VN-HoaiMyNeural", "rate": "-2%", "pitch": "-4Hz"},
+  "VOICE_MOM": {"voice": "vi-VN-HoaiMyNeural", "rate": "-4%", "pitch": "-2Hz"},
+  "VOICE_CALLER_POLICE_FAKE": {"voice": "vi-VN-NamMinhNeural", "rate": "-5%", "pitch": "-2Hz"},
+  "VOICE_DAD": {"voice": "vi-VN-NamMinhNeural", "rate": "-10%", "pitch": "-5Hz"},
+  "VOICE_NOTICE": {"voice": "vi-VN-HoaiMyNeural", "rate": "+1%", "pitch": "+0Hz"},
+  "VOICE_ADVISOR": {"voice": "vi-VN-HoaiMyNeural", "rate": "+5%", "pitch": "+1Hz"},
+  "VOICE_TEACHER": {"voice": "vi-VN-HoaiMyNeural", "rate": "-6%", "pitch": "-2Hz"},
+  "VOICE_RECRUITER": {"voice": "vi-VN-NamMinhNeural", "rate": "+12%", "pitch": "+4Hz"},
+  "VOICE_STRANGER_THREAT": {"voice": "vi-VN-NamMinhNeural", "rate": "-12%", "pitch": "-6Hz"}
+}
